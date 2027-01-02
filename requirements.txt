@@ -1,0 +1,12 @@
+matplotlib
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+windrose
+plotly
+tqdm
+pytz
+refet
+streamlit>=1.20.0
